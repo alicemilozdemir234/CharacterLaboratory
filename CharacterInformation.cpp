@@ -25,7 +25,7 @@ void CharacterInformation::showCI()
 	std::cout << "Character: " << ch << std::endl;
 	std::cout << "ASCII Code: " << static_cast<int>(ch) << std::endl;
 
-	std::cout << "Uppercase: " << ((ch >= 'A' && ch <= 'Z') ? "YES" : "NO") << std::endl;
+	std::cout << "\nUppercase: " << ((ch >= 'A' && ch <= 'Z') ? "YES" : "NO") << std::endl;
 	std::cout << "Lowercase: " << ((ch >= 'a' && ch <= 'z') ? "YES" : "NO") << std::endl;
 	std::cout << "Digit: " << ((ch >= '0' && ch <= '9') ? "YES" : "NO") << std::endl;
 	std::cout << "Alphabetic: " << (((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ? "YES" : "NO") << std::endl;

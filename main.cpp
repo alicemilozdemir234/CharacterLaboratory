@@ -1,6 +1,7 @@
 #include <iostream>
 #include "MainMenu.h"
 #include "CharacterInformation.h"
+#include "AsciiAnalyzer.h"
 
 int main()
 {
@@ -16,6 +17,9 @@ int main()
 		CharacterInformation::showCI();
 		break;
 
+	case 2:
+		AsciiAnalyzer::analyzeAscii();
+		break;
 
 	default: break;
 	}
