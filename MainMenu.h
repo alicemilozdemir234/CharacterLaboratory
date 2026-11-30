@@ -2,5 +2,5 @@
 
 namespace MainMenu 
 {
-	int operationSelection();
+	int operationSelection(); // show main menu - operation selection screen
 };

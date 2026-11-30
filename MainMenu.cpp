@@ -1,6 +1,27 @@
 #include "MainMenu.h"
 #include <iostream>
 
+/*
+========================================
+        CHARACTER LABORATORY
+========================================
+
+1. Character Information
+2. ASCII Analyzer
+3. Character Converter
+4. Alphabet Position Finder
+5. Digit Converter
+6. Character Comparison
+7. Character Arithmetic
+8. Escape Sequence Demo
+9. Character Classification
+0. Exit
+
+========================================
+
+Select an option:
+*/
+
 int MainMenu::operationSelection()
 {
 	int selection = -1;
